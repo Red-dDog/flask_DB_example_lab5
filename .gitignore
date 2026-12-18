@@ -19,3 +19,6 @@ Thumbs.db
 # Logs & local env
 *.log
 .env
+
+# Local config with credentials (use app/config/app.yml.example as a template)
+app/config/app.yml

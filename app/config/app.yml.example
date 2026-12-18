@@ -1,0 +1,8 @@
+# Copy this file to app.yml and fill in your own MySQL credentials.
+# app.yml is listed in .gitignore and must not be committed.
+database:
+  host: "localhost"
+  port: 3306
+  user: "root"
+  password: "your_password"
+  db_name: "smartwatch_db"
